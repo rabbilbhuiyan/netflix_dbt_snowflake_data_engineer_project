@@ -1,0 +1,30 @@
+[0m12:58:22.408292 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000152B7330FE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000152B525FF50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000152B5E6B620>]}
+
+
+============================== 12:58:22.424365 | e61e0019-3336-4f98-ab46-92f92629d589 ==============================
+[0m12:58:22.424365 [info ] [MainThread]: Running with dbt=1.11.2
+[0m12:58:22.440222 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\rabbi\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt init netflix', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m12:58:22.952113 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\rabbi\.dbt
+[0m12:58:22.973839 [debug] [MainThread]: Starter project path: C:\Users\rabbi\DataEngineering\dbt_netflix\venv\Lib\site-packages\dbt\include\starter_project
+[0m12:58:23.036612 [info ] [MainThread]: 
+Your new dbt project "netflix" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:58:23.036612 [info ] [MainThread]: Setting up your profile.
+[0m13:10:14.535717 [info ] [MainThread]: Profile netflix written to C:\Users\rabbi\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m13:10:14.538451 [debug] [MainThread]: Command `dbt init` succeeded at 13:10:14.538451 after 712.53 seconds
+[0m13:10:14.538451 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000152B5DCD8B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000152B85B2000>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000152B854B200>]}
+[0m13:10:14.539721 [debug] [MainThread]: Flushing usage events
+[0m13:10:15.969998 [debug] [MainThread]: An error was encountered while trying to flush usage events
