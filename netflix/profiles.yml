@@ -1,0 +1,13 @@
+netflix:
+  outputs:
+    dev:
+      account: OTWSNLW-RT47191
+      database: MOVIELENS
+      password: dbtPassword123
+      role: TRANSFORM
+      schema: DEV
+      threads: 1
+      type: snowflake
+      user: dbt
+      warehouse: COMPUTE_WH
+  target: dev
